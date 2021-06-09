@@ -48,7 +48,6 @@ docker-compose up --build -d
 2. Once everything is done on docker side, you should be able to access on the PwnMachine at `http://your_address_ip` 
 
 ```
-Starting pm_elasticsearch_1 ... done
 Starting pm_powerdns-db_1   ... done
 Starting pm_redis_1         ... done
 Starting pm_powerdns_1      ... done
