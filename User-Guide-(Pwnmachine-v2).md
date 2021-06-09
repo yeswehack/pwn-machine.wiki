@@ -5,7 +5,6 @@
 * [Docker](https://github.com/yeswehack/pwn-machine/wiki/User-Guide#docker)
 * [DNS](https://github.com/yeswehack/pwn-machine/wiki/User-Guide#DNS)
 * [Traefik](https://github.com/yeswehack/pwn-machine/wiki/User-Guide#Traefik)
-* [Misc](https://github.com/yeswehack/pwn-machine/wiki/User-Guide#Misc)
 
 ## Docker
 
@@ -78,9 +77,3 @@ From your cloud hosting, you can then configure the DNS server used as `ns.examp
 ### Middlewares
 
 ### Services
-
-## MISC
-
-### How to reset your 2FA authentication
-
-**You can reset your 2FA authentication by set `First run down = 0`**
