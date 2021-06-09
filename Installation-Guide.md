@@ -103,10 +103,10 @@ your_adress_ip
 
 For this example, we will create a new subdomain like `manager.example.com` to expose the **PwnMachine** interface on it and accessible in HTTPS.
 
-1. Go on DOCKER > CONTAINERS
+1. Go on **DOCKER** > **CONTAINERS**
 2. Right click on **pm_manager**
 3. Click on **Expose via traefik**
-4. A new window should opened : 
+4. A new window should open: 
 
 ```
 Name: pm_manager-router
