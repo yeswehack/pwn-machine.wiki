@@ -12,3 +12,13 @@
 Create a LUA A rule that return a random IP from a list, don't forget to put a short TTL.
 
 ![rebind](https://i.imgur.com/UnM9V1T.png)
+
+
+# Creating a catchall http
+
+If you want to create a router that match all subdomain and a parent you can use this rule
+```
+HostRegexp(`example.com`, `{subdomain:.*}.example.com`)
+```
+And dont forget to put a low priority 
+
