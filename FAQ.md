@@ -1,8 +1,7 @@
 ## Frequently Asked Questions (FAQ)
 
-**> How I can reset my 2FA?**
-
-If you lost your 2FA device, you can reset it. You can reset your 2FA authentication by set `First run down = 0`
+**> How I can reset my password/2FA?**
+You can run `docker exec -it pm_manager bash python reset_auth.py` and restart the manager docker.
 
 **> Why I can't open web shell?**
 
