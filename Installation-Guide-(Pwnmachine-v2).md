@@ -126,7 +126,7 @@ Now, wait the DNS propagation and after some minutes you should be able to conne
 
 ** > How I can reset my 2FA?**
 
-_If you lost your 2FA device, you can reset it._
+_If you lost your 2FA device, you can reset it. You can reset your 2FA authentication by set `First run down = 0`_
 
 ** > Why I can't open web shell?**
 
