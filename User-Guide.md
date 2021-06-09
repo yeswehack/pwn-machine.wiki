@@ -67,13 +67,27 @@ From your cloud hosting, you can then configure the DNS server used as `ns.examp
   - Record = `10 mail.example.com.`
 
 ## Traefik
+[Traefik](https://doc.traefik.io/traefik/getting-started/concepts/)
+
+> Traefik is an Edge Router, it means that it's the door to your platform, and that it intercepts and routes every incoming request: it knows all the logic and every rule that determine which services handle which requests (based on the path, the host, headers, and so on ...).
+
+Pwn-machine try to do a one-to-one mapping of traefik configuration. Pwn-machine use redis as a database to store traefik configuration. This allow you to update almost any settings without the need to restart treafik.
+
+By default traefik will listen on TCP port 80 and 443.
 
 ### Overview
+This tab give you a global view of the configuration of traefik.
 
 ### Entrypoints
-
+[Entrypoints](https://doc.traefik.io/traefik/routing/entrypoints/)
+> EntryPoints are the network entry points into Traefik. They define the port which will receive the packets, and whether to listen for TCP or UDP.
 ### Routers
 
+[Routers](https://doc.traefik.io/traefik/routing/routers/)
+> A router is in charge of connecting incoming requests to the services that can handle them. In the process, routers may use pieces of middleware to update the request, or act before forwarding the request to the service.
 ### Middlewares
-
+[Middlewares](https://doc.traefik.io/traefik/middlewares/overview/)
+> Attached to the routers, pieces of middleware are a means of tweaking the requests before they are sent to your service (or before the answer from the services are sent to the clients).
 ### Services
+[Services](https://doc.traefik.io/traefik/routing/services/)
+> The Services are responsible for configuring how to reach the actual services that will eventually handle the incoming requests.
