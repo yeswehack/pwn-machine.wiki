@@ -121,3 +121,13 @@ Domain: *.example.com
 ```
 
 Now, wait the DNS propagation and after some minutes you should be able to connect on `manager.example.com`.
+
+## FAQ
+
+** > How I can reset my 2FA?**
+
+_If you lost your 2FA device, you can reset it._
+
+** > Why I can't open web shell?**
+
+_Web shell use websocket which are only available in HTTPS. We invite you to configure SSL Certificate on Pwnmachine and retry again_
