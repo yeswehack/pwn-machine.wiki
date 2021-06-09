@@ -99,9 +99,9 @@ your_adress_ip
 
 **Now you need to update your DNS servers at your ISP with the one that has just been configured.**
 
-### How to expose a docker container on a subdomain and use HTTPS on it
+### How to expose a docker container on a subdomain and use HTTPS
 
-For this part, we will create a new subdomain like `manager.example.com` to expose the **PwnMachine** interface on it and accessible in HTTPS.
+For this example, we will create a new subdomain like `manager.example.com` to expose the **PwnMachine** interface on it and accessible in HTTPS.
 
 1. Go on DOCKER > CONTAINERS
 2. Right click on **pm_manager**
