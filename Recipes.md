@@ -10,4 +10,5 @@
 # DNS Rebinding
 
 Create a LUA A rule that return a random IP from a list, don't forget to put a short TTL.
-![rebind]https://i.imgur.com/UnM9V1T.png)
+
+![rebind](https://i.imgur.com/UnM9V1T.png)
