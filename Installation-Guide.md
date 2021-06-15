@@ -1,9 +1,10 @@
 ## Table of Contents
 
-* [Requirements](https://github.com/yeswehack/pwn-machine/wiki/Installation-Guide#requirements)
-* [Installation](https://github.com/yeswehack/pwn-machine/wiki/Installation-Guide#installation)
-* [First run & configuration](https://github.com/B-i-t-K/PwnMachinev2/wiki/Installation-Guide#first-run--configuration)
-* [Frequently Asked Questions (FAQ)](https://github.com/yeswehack/pwn-machine/wiki/Installation-Guide-(Pwnmachine-v2)#frequently-asked-questions-faq)
+* [Requirements](#requirements)
+* [Installation](#installation)
+* [First run & configuration](#first-run--configuration)
+* [Updating pwn-machine](#updating)
+* [Frequently Asked Questions (FAQ)](./Installation-Guide-(Pwnmachine-v2)#frequently-asked-questions-faq)
 
 ## Requirements
 To use the PwnMachine, you don't need many prerequisites. You just need to have docker on your machine. We do not provide a tutorial for installing Docker, you can find all the useful information here: [https://docs.docker.com/get-started/](https://docs.docker.com/get-started/).
@@ -122,3 +123,13 @@ Domain: *.example.com
 ```
 
 Now, wait the DNS propagation and after some minutes you should be able to connect on `manager.example.com`.
+
+
+
+## Updating
+
+To update pwn-machine simply run
+```
+git pull && docker-compose up --build -d
+```
+This will pull the latest version and only restart the relevant containers. 
